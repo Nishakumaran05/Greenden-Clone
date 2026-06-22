@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+}
+
+.nav {
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    background-color: rgb(200, 252, 241);
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+}
+
+.nav-con {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    right: 40px;
+    
+}
+
+.nav-con a {
+    text-decoration: none;
+    color: rgb(146, 137, 137);
+}
+.nav-con a:hover{
+    text-decoration:underline;
+    color: black;
+}
+
+.Home {
+    width: 100vw;
+    height: 60vh;
+
+}
+
+.Home img {
+    width: 100%;
+    height: 100%;
+    
+}
+
+.Plants {
+    width: 80%;
+    height: 50%;
+    margin: 50px;
+    font-size: larger;
+}
+
+.footer {
+    background-color: rgb(200, 252, 241);
+    width: 97vw;
+    height: 150px;
+    padding: 20px;
+    margin-top: 50px;
+
+}

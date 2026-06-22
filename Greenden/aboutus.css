@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+}
+
+.nav {
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    background-color: rgb(200, 252, 241);
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+}
+
+.nav-con {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    right: 40px;
+    
+}
+
+.nav-con a {
+    text-decoration: none;
+    color: rgb(146, 137, 137);
+}
+.nav-con a:hover{
+    text-decoration:underline;
+    color: black;
+}
+
+.about{
+    width: 90vw;
+    height: 20vh;
+    text-align: center;
+    margin: 20px;
+    margin-left: 70px;
+    font-size: larger;
+}
+
+.content{
+    display: flex;
+    gap: 60px;
+    margin-top: 50px;
+    margin-left: 90px;
+}
+.box{
+    width: 360px;
+    height: 270px;
+    border: 1px solid;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+    
+}
+.text{
+    margin: 10px;
+}
+
+.footer {
+    background-color: rgb(200, 252, 241);
+    width: 100vw;
+    height: 150px;
+    padding: 20px;
+    margin-top: 50px;
+
+}

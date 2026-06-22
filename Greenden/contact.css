@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    height: 100%;
+}
+
+.nav {
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    background-color: rgb(200, 252, 241);
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+
+.nav-con {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    right: 40px;
+
+}
+
+.nav-con a {
+    text-decoration: none;
+    color: rgb(146, 137, 137);
+}
+.nav-con a:hover{
+    text-decoration:underline;
+    color: black;
+}
+
+
+.contact {
+    width: 500px;
+    height: 500px;
+    
+    margin-top: 60px;
+    margin-left: 400px;
+    text-align: center;
+
+}
+
+.contact input {
+    width: 100%;
+    height: 30px;
+    margin: 25px;
+    
+
+}
+
+.contact textarea {
+    width: 100%;
+    height: 50px;
+    margin: 25px;
+    border: 2px solid;
+}
+
+.contact button {
+    width: 140px;
+    height: 30px;
+    background-color: rgb(124, 212, 171);
+    border-radius: 20px;
+    border: 0;
+    margin-left: 40px;
+}
+
+.footer {
+    background-color: rgb(200, 252, 241);
+    width: 97vw;
+    height: 30vh;
+    padding: 20px;
+    margin-top: 50px;
+
+
+}
+
+@media screen and (max-width:425px) {
+    .nav {
+        width: 100%;
+
+    }
+
+    .nav-con {
+
+        display: none;
+    }
+
+    
+
+
+}
+@media screen and (max-width:768px) {
+    .nav {
+        width: 100%;
+    }
+
+    .nav-con {
+        right: 60px;
+    }
+
+    
+}
+
